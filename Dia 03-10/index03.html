@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .destaque {
+      color: white;
+      background-color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<p id="paragrafo">Clique aqui para destacar</p>
+
+<script>
+  const p = document.getElementById("paragrafo");
+
+  p.addEventListener("click", () => {
+    p.classList.toggle("destaque");
+  });
+</script>
+
+</body>
+</html>

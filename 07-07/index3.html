@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<input type="number" id="idade3" placeholder="digite sua idade">
+        <button onclick="resposta3()"> verificar </button>
+        <p id="saida3"></p>
+        <script>
+         function resposta3(){
+         const idade = Number(document.getElementById("idade3").value);
+         if (idade >=16) {
+
+        document.getElementById("saida3").innerText = "pode votar";
+
+
+         } else {
+
+         document.getElementById("saida3").innerText ="não pode votar";
+
+
+         }
+
+         }
+        
+        </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

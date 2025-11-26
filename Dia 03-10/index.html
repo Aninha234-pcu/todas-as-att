@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1 id="meutitulo">Titulo Original</h1>
+<button id="meuBotao">Trocar Titulo</button>
+
+<script>
+ const Titulo = document.querySelector("#meutitulo")
+ const botao = document.querySelector("#meuBotao")
+ botao.addEventListener("click" ,() => {
+    Titulo.textContent = "Título alterado com querySeletor!"
+    Titulo.style.color = "blue"
+
+ })
+
+</script>
+
+</body>
+</html>

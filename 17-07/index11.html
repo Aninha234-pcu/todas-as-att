@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<input type="number" id="incio">
+<input type="number" id="fim">
+<input type="number" id="passo">
+<button onclick="personalizada()">contar</button>
+<p id="saida11"></p>
+
+
+<script>
+ 
+ function personalizada(){
+let i = Number(document.getElementById("inicio").value);
+let f = Number(document.getElementById("fim").value);
+let p = Number(document.getElementById("passo").value);
+
+let resultado="";
+
+for (let c = i; c <=f; c +=p){
+resultado +=c + "";
+
+
+
+}
+
+document.getElementById("saida11").innerText= resultado;
+
+
+
+
+ }
+
+
+
+</script>
+
+
+</body>
+</html>

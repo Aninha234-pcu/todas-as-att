@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício</title>
+
+  <style>
+
+    .minhaClasse {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+  </style>
+
+  <script>
+    function mudarCorParaAzul() {
+      var paragrafos = document.getElementsByClassName("minhaClasse");
+      for (var i = 0; i < paragrafos.length; i++) {
+        paragrafos[i].style.color = "blue";
+      }
+    }
+  </script>
+
+</head>
+<body>
+  <p class="minhaClasse">Parágrafo 1</p>
+  <p class="minhaClasse">Parágrafo 2</p>
+  <p class="minhaClasse">Parágrafo 3</p>
+
+  <button onclick="mudarCorParaAzul()">Mudar cor para azul</button>
+  
+</body>
+</html>

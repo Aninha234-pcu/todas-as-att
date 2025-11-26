@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<button onclick="escada()">Gerar Escada</button>
+<pre id="saida14"></pre>
+
+<script>
+function escada(){
+
+let escada='';
+for (let i = 1; i <= 5; i ++){
+
+escada +='*'.repeat(i)+'\\n';
+
+}
+
+ document.getElementById('saida14').innerText=escada;
+}
+
+
+
+</script>
+
+
+
+
+</body>
+</html>

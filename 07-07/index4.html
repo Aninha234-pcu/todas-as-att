@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<input type="number" id="numero4" placeholder="digite um número">
+        <button onclick="resposta4()"> verificar </button>
+        <p id="saida4"></p>
+        <script>
+
+         function resposta4(){
+            const idade = Number(document.getElementById("numero4").value);
+                if (idade % 2 === 0 ) {
+
+                    document.getElementById("saida4").innerText = "par";
+
+
+                } else {
+
+                    document.getElementById("saida4").innerText ="impar";
+
+
+                }
+
+         }
+        
+        </script>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

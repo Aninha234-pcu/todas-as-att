@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<input type="number" id="num5a" placeholder="número 1">
+<input type="number" id="num5b" placeholder="número 2">
+<button onclick="resposta5()"> comparar </button>
+        <p id="saida5"></p>
+
+        <script>
+
+         function resposta5(){
+
+         const a  = Number(document.getElementById("num5a").value);
+         const b = Number(document.getElementById("num5b").value);
+
+         if(a > b) {
+
+        document.getElementById("saida5").innerText = a + "é maior que" + b;
+
+         
+
+         } else if (b > a) {
+
+         document.getElementById("saida5").innerText = b + "é maior que" + a;
+
+
+         } else {    
+
+        document.getElementById("saida5").innerText = "os dois são iguais";
+         
+         }
+        }
+        </script>
+
+        
+    
+    
+
+
+
+
+
+
+
+</body>
+</html>

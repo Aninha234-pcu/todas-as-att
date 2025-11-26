@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<input type="number" id="nota6" placeholder="digite a nota (0 a 100)">
+        <button onclick="resposta6()"> verificar </button>
+        <p id="saida6"></p>
+        <script>
+         function resposta6(){
+         const nota = Number(document.getElementById("nota6").value);
+         if (nota >=60) {
+
+        document.getElementById("saida6").innerText = "aprovado!";
+
+
+         } else {
+
+         document.getElementById("saida6").innerText ="reprovado.";
+
+
+         }
+
+         }
+        
+        </script>
+
+
+
+
+
+
+
+
+
+</body>
+</html>

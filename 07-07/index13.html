@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+        <input type="number" id="num13">
+     
+        <button onclick="resposta13()"> verifivcar </button>
+        <p id="saida13"></p>
+        <script>
+         function resposta13(){
+         const num = Number(document.getElementById("num13").value);
+         
+         if (num %5 === 0) {
+
+        document.getElementById("saida13").innerText = "e múltiplo de 5.";
+
+
+         } else {
+
+         document.getElementById("saida13").innerText ="não é múltiplo de 5.";
+
+
+         }
+
+         }
+        
+        </script>
+
+
+
+
+
+</body>
+</html>

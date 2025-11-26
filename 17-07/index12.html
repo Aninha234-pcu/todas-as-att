@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<button onclick="todasTabuadas()">Ver todas</button>
+<pre id ="saida12"></pre>
+
+
+<script>
+
+function todasTabuadas(){
+
+let texto='';
+
+for(let n = 1;n<=5;n++){
+
+texto +=`tabuada do ${n}:\n`;
+for (let i = 1; i <=10;i ++){
+    texto += `${n}x${i} = ${n*i}\n;`
+}
+texto+='\n';
+}
+
+document.getElementById('saida12').innerText = texto;
+
+}
+
+
+
+</script>
+
+
+
+</body>
+</html>

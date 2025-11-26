@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    button {
+      margin-top: 10px;
+      display: block;
+    }
+   </style>
+
+</head>
+<body>
+
+  
+  <h1 id="meuTitulo">Título Original</h1>
+  <h2 class="minhaClasse">Subtítulo 1</h2>
+  <h2 class="minhaClasse">Subtítulo 2</h2>
+
+  
+  <p>Parágrafo 1</p>
+  <p>Parágrafo 2</p>
+  <p>Parágrafo 3</p>
+
+  
+  <button onclick="alterarTitulo()">Alterar Título</button>
+  <button onclick="mudarH2ParaVerde()">Mudar H2 para Verde</button>
+  <button onclick="mudarParagrafosParaLaranja()">Mudar Parágrafos para Laranja</button>
+
+  
+  <script>
+    function alterarTitulo() {
+      const titulo = document.getElementById("meuTitulo");
+      titulo.textContent = "Título Alterado!";
+    }
+
+    function mudarH2ParaVerde() {
+      const subtitulos = document.getElementsByClassName("minhaClasse");
+      for (let i = 0; i < subtitulos.length; i++) {
+        subtitulos[i].style.color = "green";
+      }
+    }
+
+    function mudarParagrafosParaLaranja() {
+      const paragrafos = document.getElementsByTagName("p");
+      for (let i = 0; i < paragrafos.length; i++) {
+        paragrafos[i].style.color = "orange";
+      }
+    }
+  </script>
+
+
+</body>
+</html>

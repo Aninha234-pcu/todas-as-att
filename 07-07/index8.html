@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+       <input type="number" id="temp8" placeholder="digite a temperatura">
+        <button onclick="resposta8()"> verificar </button>
+        <p id="saida8"></p>
+        <script>
+         function resposta8(){
+         const temp = Number(document.getElementById("temp8").value);
+         if (temp > 30) {
+
+        document.getElementById("saida8").innerText = "esta quente!";
+
+
+         } else {
+
+         document.getElementById("saida8").innerText ="temperatura agradavel.";
+         
+
+
+         
+           
+
+         }
+         }
+        </script>
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<input type="number" id="hora14" placeholder="digite av hora(0 a 23)">
+    
+        <button onclick="resposta14()"> ver saudação </button>
+        <p id="saida14"></p>
+        <script>
+         function resposta14(){
+         const hora = Number(document.getElementById("hora14").value);
+         let saudacao = "";
+         if (hora >= 6 && hora <  12) {
+            saudacao = "bom dia!";
+
+        
+
+         } else  if (hora >= 12 && hora <18){
+
+         saudacao = "boa tarde!";
+
+
+         }else{
+
+            saudacao= "boa noite!";
+         }
+       
+        document.getElementById("saida14").innerText = saudacao;
+
+
+         }
+        
+        </script>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+<p id="alvo">Texto normalzinho e pá.</p>
+<button onclick="aplicarEstilo()">Roxinho</button>
+<button onclick="removerEstilo()">Sem Roxinho</button>
+
+<script>
+  function aplicarEstilo() {
+    const p = document.getElementById("alvo");
+    p.setAttribute("style", "color: purple; background-color: #f0f0f0;");
+  }
+
+  function removerEstilo() {
+    const p = document.getElementById("alvo");
+    p.removeAttribute("style");
+  }
+</script>

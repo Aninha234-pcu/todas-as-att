@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div class="calculadora">
+        <h2>Calculadora</h2>
+        <input type="text" id="display" disabled>
+        <div class="botoes">
+        <button class="btn" onclick="Limpar()">C</button>
+        <button class="btn" onclick="Apagar()"><-</button>
+        <button class="btn" onclick="Adicionar('/')">/</button>
+        <button class="btn" onclick="Adicionar('*')">X</button>
+
+        <button class="btn" onclick="Adicionar('7')">7</button>
+        <button class="btn" onclick="Adicionar('8')">8</button>
+        <button class="btn" onclick="Adicionar('9')">9</button>
+
+        <button class="btn" onclick="Adicionar('-')">-</button>
+
+        <button class="btn" onclick="Adicionar('4')">4</button>
+        <button class="btn" onclick="Adicionar('5')">5</button>
+        <button class="btn" onclick="Adicionar('6')">6</button>
+
+        <button class="btn" onclick="Adicionar('+')">+</button>
+
+        <button class="btn" onclick="Adicionar('1')">1</button>
+        <button class="btn" onclick="Adicionar('2')">2</button>
+        <button class="btn" onclick="Adicionar('3')">3</button>
+
+        <button class="btn" onclick="Calcular('=')">=</button>
+        <button class="btn" onclick="Adicionar('0')">0</button>
+        <button class="btn" onclick="Adicionar('.')">.</button>
+        
+
+        </div>
+    </div>
+ 
+     <script src="script.js"></script>
+</body>
+</html>

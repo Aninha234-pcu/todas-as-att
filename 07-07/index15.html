@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<input type="number" id="idade15" placeholder="idade">
+  <label><input type="checkbox" id="acompanhado15"> está acompanhado?</label>
+        <button onclick="resposta15()"> verificar </button>
+        <p id="saida15"></p>
+        <script>
+         function resposta15(){
+         const idade= Number(document.getElementById("idade15").value)
+         const acompanhado= document.getElementById("acompanhado15").checked;
+         if (idade >=12 || acompanhado) {
+
+        document.getElementById("saida15").innerText = "pode entrar!";
+
+
+         } else {
+
+         document.getElementById("saida15").innerText ="não pode entrar.";
+
+
+         }
+
+         }
+        
+        </script>
+
+
+
+
+</body>
+</html>

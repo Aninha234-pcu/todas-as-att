@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício</title>
+
+  <style>
+    .minhaClasse {
+      font-size: 20px;
+    }
+  </style>
+
+  <script>
+    function aplicarAlteracoes() {
+      
+      document.getElementById("meuTitulo").innerText = "Título Alterado";
+
+      
+      var subtitulos = document.getElementsByClassName("minhaClasse");
+      for (var i = 0; i < subtitulos.length; i++) {
+        subtitulos[i].style.color = "green";
+      }
+
+      
+      var paragrafos = document.getElementsByTagName("p");
+      var ultimoParagrafo = paragrafos[paragrafos.length - 1];
+      ultimoParagrafo.style.color = "blue";
+    }
+  </script>
+  
+</head>
+<body>
+  
+  <h1 id="meuTitulo">Título Original</h1>
+
+  
+  <h2 class="minhaClasse">Subtítulo 1</h2>
+  <h2 class="minhaClasse">Subtítulo 2</h2>
+
+  
+  <p>Parágrafo 2</p>
+  <p>Parágrafo 3</p>
+
+  
+  <button onclick="aplicarAlteracoes"></button>

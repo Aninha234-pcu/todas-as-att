@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <input type="number" id="num9" placeholder="digite um número">
+        <button onclick="resposta9()"> verificar </button>
+        <p id="saida9"></p>
+        <script>
+         function resposta9(){
+         const num = Number( document.getElementById("num9").value);
+         if (num >= 1 && num <=100) {
+
+        document.getElementById("saida9").innerText = "esta dentro intervalo.";
+
+        document.getElementById("saida9").innerText = "fora do intervalo.";
+
+         
+           
+
+         }
+         }
+        </script>
+
+
+    
+
+
+
+
+</body>
+</html>

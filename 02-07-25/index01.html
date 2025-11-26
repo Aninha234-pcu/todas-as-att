@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    
+
+
+</head>
+<body>
+    <h1>Minha Apresentação</h1>
+    <div class="formulario">
+    <label for="nome">Seu nome:</label>
+    <input type="text" id="nome"/>
+
+    <label for="frase">Uma frase sobre você:</label>
+    <input type="text" id="frase"/>
+
+    <label for="cor">Cor de fundo</label>
+    <input type="color" id="cor"/>
+
+    <label for="imagem">URL da imagem</label>
+    <input type="text" id="imagem"/>
+
+
+<button onclick="geraApresentacao()">Gerar Apresentação</button>
+
+</div>
+
+
+<div id="resultado" class="cartao"></div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

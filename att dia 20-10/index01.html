@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>coisinhas</title>
+</head>
+<body>
+
+<p id="texto">ai que não sei oq lá</p>
+
+<button onclick="aumentarFonte()">Aumentar Fonte</button>
+<button onclick="mudarFundo()">Mudar Fundo</button>
+
+<script>
+  function aumentarFonte() {
+    const p = document.getElementById("texto");
+    const tamanhoAtual = window.getComputedStyle(p).fontSize;
+    const novoTamanho = parseFloat(tamanhoAtual) + 2;
+    p.style.fontSize = novoTamanho + "px";
+  }
+
+  function mudarFundo() {
+    const p = document.getElementById("texto");
+    p.style.backgroundColor = "lightyellow";
+  }
+</script>
+
+</body>
+</html>

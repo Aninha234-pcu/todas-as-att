@@ -1,0 +1,172 @@
+ *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+
+    /* Cabeçalho */
+    body{
+      font-family: 'segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #111;
+      background: color #f9f9f9; 
+    
+    }
+
+
+    /* Links do Cabeçalho */
+.container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+
+    .navbar {
+      background:#fff ;
+      padding: 20px 0;
+      border-bottom: 1px solid #eee;
+      
+
+
+    }
+
+
+    .navbar.container {
+     display: flex;
+     justify-content: space-between ;
+     align-items: center;
+    }
+
+
+    /* Botão Sign Up */
+    .logo  {
+      font-size: 24px;
+      font-weight: bold;
+
+     
+    }
+
+
+    .nav-links {
+        list-style: none;
+        display: flex;
+       gap: 30px;
+    }
+
+    /* Banner Principal */
+       .nav-links a {
+    text-decoration: none;
+      color:#000 ;
+      font-weight: 500;
+    }
+
+
+    /* Texto à esquerda */
+    .btn-sigrup{
+    padding: 10px 20px;
+    background-color: #3366ff;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    }
+    
+    
+
+
+    .banner-text h1 {
+      font-size: 36px;
+      font-weight: bold;
+    }
+
+
+    .banner-text p {
+      font-size: 18px;
+      margin: 20px 0;
+    }
+
+
+    /* Banner azul à direita */
+    .banner-blue {
+      background-color: #007BFF;
+      width: 70%;
+      height: 92%;
+    }
+
+
+    /* Seção do texto fora do banner */
+    .text-section {
+      position: absolute;
+      top: 50%;
+      right: 10%;
+      transform: translateY(-50%);
+      max-width: 300px;
+      color: #333;
+    }
+
+
+    .text-section h2 {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+
+    .text-section p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+
+    .get-started-btn {
+      background-color: #007BFF;
+      padding: 10px 20px;
+      border-radius: 5px;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+
+    .get-started-btn:hover {
+      background-color:#007BFF;
+    }
+
+
+    /* Ícones na parte inferior */
+.icons {
+  display: flex;
+  justify-content: space-around;
+  margin: 50px 0;
+}
+
+
+.icon-item {
+  text-align: center;
+}
+
+
+.icon-item i {
+  font-size: 50px;
+  color: #696a6b;
+}
+
+
+.icon-item h3 {
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+
+    /* Footer */
+    footer {
+      background-color: #f1f1f1;
+      text-align: center;
+      padding: 20px;
+      color: gray;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+

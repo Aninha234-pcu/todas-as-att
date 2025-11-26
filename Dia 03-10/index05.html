@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Manipulação com JavaScript</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    .paragrafo {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="titulo">Título original</h1>
+
+  <p class="paragrafo">Parágrafo 1 com classe.</p>
+  <p class="paragrafo">Parágrafo 2 com classe.</p>
+  <p>Parágrafo 3 sem classe.</p>
+
+  <button onclick="modificarTexto()">Clique para modificar</button>
+
+  <script>
+    function modificarTexto() {
+      
+      const titulo = document.getElementById("titulo");
+      titulo.textContent = "Título alterado com getElementById";
+
+     
+      const paragrafosClasse = document.getElementsByClassName("paragrafo");
+      paragrafosClasse[0].textContent = "Texto alterado com getElementsByClassName";
+
+      
+      const todosParagrafos = document.getElementsByTagName("p");
+      todosParagrafos[1].textContent = "Texto alterado com getElementsByTagName";
+
+      
+      const tituloQuery = document.querySelector("#titulo");
+      tituloQuery.textContent = "Título final com querySelector";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício </title>
+
+  <script>
+    function mudarUltimoParagrafo() {
+      var paragrafos = document.getElementsByTagName("p");
+      var ultimo = paragrafos[paragrafos.length - 1];
+      ultimo.style.color = "red";
+    }
+  </script>
+
+</head>
+<body>
+    
+  <p>Parágrafo 1</p>
+  <p>Parágrafo 2</p>
+  <p>Parágrafo 3</p>
+  <p>Parágrafo 4</p>
+
+  <button onclick="mudarUltimoParagrafo()">Mudar cor do último parágrafo</button>
+</body>
+</html>

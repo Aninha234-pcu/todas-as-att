@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>setAttribute / removeAttribute</title>
+</head>
+<body>
+
+<p id="texto">Texto personalizável</p>
+<button onclick="aplicarEstilo()">Aplicar estilo</button>
+<button onclick="removerEstilo()">Remover estilo</button>
+
+<script>
+  const texto = document.getElementById("texto");
+
+  function aplicarEstilo() {
+    texto.setAttribute("style", "color: blue; background-color: lightgray; font-size: 20px;");
+  }
+
+  function removerEstilo() {
+    texto.removeAttribute("style");
+  }
+</script>
+
+</body>
+</html>

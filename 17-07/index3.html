@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<button onclick="pares()">Mostrar pares</button>
+<p id="saida3"></p>
+
+<script>
+ function pares(){
+ 
+    
+    let resultado = '';
+    for(let i= 2; i <= 100; i+=2) {
+  
+        resultado += i + '';
+
+
+    }
+document.getElementById('saida3').innerText = resultado;
+
+ }
+
+
+</script>
+
+
+
+
+</body>
+</html>

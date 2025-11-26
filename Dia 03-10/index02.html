@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .ativo {
+      background-color: green;
+      color: white;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="caixa">Texto aqui</div>
+<button onclick="ativar()">Ativar</button>
+<button onclick="desativar()">Desativar</button>
+
+<script>
+  const caixa = document.getElementById("caixa");
+
+  function ativar() {
+    caixa.classList.add("ativo");
+  }
+
+  function desativar() {
+    caixa.classList.remove("ativo");
+  }
+</script>
+
+</body>
+</html>

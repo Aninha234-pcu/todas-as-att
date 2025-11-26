@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<button onclick="bissextos()">Ver Anos</button>
+<p id="saida10"></p>
+
+<script>
+ function bissextos(){
+ 
+    
+    let texto = '';
+    for(let ano = 2000; ano<=2024; ano++) {
+  
+        if (ano % 4===0){}
+        texto += ano + '';
+
+    
+    }
+document.getElementById('saida10').innerText = texto;
+
+ }
+
+
+</script>
+
+
+
+
+
+
+</body>
+</html>

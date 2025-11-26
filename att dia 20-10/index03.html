@@ -1,0 +1,22 @@
+<style>
+  #exemplo {
+    color: green;
+    font-size: 18px;
+  }
+</style>
+
+<p id="exemplo">ai q não sei oq lá 03.</p>
+<p id="infoEstilo"></p>
+
+<script>
+  const p = document.getElementById("exemplo");
+  const estilos = window.getComputedStyle(p);
+  const cor = estilos.color;
+  const tamanho = estilos.fontSize;
+
+  console.log("Cor:", cor);
+  console.log("Fonte:", tamanho);
+
+  document.getElementById("infoEstilo").innerText = 
+    `Cor: ${cor} | Tamanho da fonte: ${tamanho}`;
+</script>

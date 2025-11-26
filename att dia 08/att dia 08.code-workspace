@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../att dia 23-04"
+		},
+		{
+			"path": "../Calixto"
+		},
+		{
+			"path": "../dureis"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "att dia 08"
+	}
+}
